@@ -1,0 +1,46 @@
+{
+    "version": 1,
+    "name": "MenuActions",
+    "maps": [
+        {
+            "name": "Menu",
+            "id": "c248385c-da82-4584-98dd-d8ad0e866a1b",
+            "actions": [
+                {
+                    "name": "Start",
+                    "type": "Button",
+                    "id": "0d23a8de-42bd-4bf8-a6b3-a6d3a35ad3de",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "ddcc9e7b-b01f-4a0c-a251-de85b471e105",
+                    "path": "<Keyboard>/space",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Start",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "a6111974-6740-4b88-989c-ba8f9a83ddb7",
+                    "path": "<Keyboard>/enter",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Start",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
